@@ -1,6 +1,6 @@
 using System.ComponentModel.Design;
 using System.Threading;
-internal class Program
+internal class L1_amidShop
 {
     private static void Main(string[] args)
     {
@@ -74,7 +74,7 @@ internal class Program
 
             while (abilityToPay != "yes" || abilityToPay != "no")
             {
-                Console.Write("Invalid choice. Please enter 'yes' or 'no':");
+                Console.Write("Invalid choice. Please enter 'Yes' or 'No':");
                 abilityToPay = Console.ReadLine().ToLower();
 
                 if (abilityToPay == "yes")
@@ -115,6 +115,7 @@ internal class Program
                     Console.WriteLine($"Enough money status: {amountPaid >= totalToPay}");
                     Thread.Sleep(1500);
                     Console.WriteLine("\n********Thank you for purchase!********");
+                    break;
 
                 }
 
@@ -144,7 +145,9 @@ internal class Program
             Console.WriteLine($"Enough money status: {amountPaid >= totalToPay}");
             Thread.Sleep(1500);
             Console.WriteLine("\n********Thank you for purchase!********");
+            
         }
+       
         }
     }
 
